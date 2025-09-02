@@ -1,0 +1,50 @@
+Sample Written History and Physical Examination
+
+Patient Name: Rogers, Pamela
+Date: 6/2/04
+Referral Source: Emergency Department
+Data Source: Patient
+
+Chief Complaint & ID: Ms. Rogers is a 56 y/o WF having chest pains for the last week.
+
+History of Present Illness: The patient was admitted to the emergency department with complaints of chest pain that began one week ago. The pain is described as pressure-like, located in the center of the chest, and radiates to the left arm. The pain is worse with exertion and relieved with rest. Associated symptoms include shortness of breath, diaphoresis, and nausea.
+
+Past Medical History: Hypertension, diabetes mellitus type 2, hyperlipidemia
+
+Surgical History: Appendectomy (1995)
+
+Medications: Lisinopril 10mg daily, Metformin 500mg twice daily, Atorvastatin 20mg daily
+
+Allergies: Penicillin (rash)
+
+Social History: 20 pack-year smoking history, quit 5 years ago. Occasional alcohol use.
+
+Family History: Father died of myocardial infarction at age 58. Mother has diabetes.
+
+Review of Systems: Positive for chest pain, shortness of breath, diaphoresis, nausea. Negative for fever, cough, hemoptysis, edema, or syncope.
+
+Physical Examination:
+Vital Signs: BP 160/95, HR 88, RR 18, T 98.6°F, O2 Sat 96% on RA
+General: Alert and oriented, in mild distress due to chest pain
+HEENT: Normocephalic, atraumatic, PERRLA, oropharynx clear
+Cardiovascular: Regular rate and rhythm, S1 and S2 present, no murmurs, gallops, or rubs
+Pulmonary: Clear to auscultation bilaterally, no wheezes, rales, or rhonchi
+Abdomen: Soft, non-tender, non-distended, no hepatosplenomegaly
+Extremities: No edema, cyanosis, or clubbing
+Neurological: Cranial nerves II-XII intact, motor and sensory function normal
+
+Assessment:
+1. Acute coronary syndrome - rule out myocardial infarction
+2. Hypertension
+3. Diabetes mellitus type 2
+4. Hyperlipidemia
+
+Plan:
+1. Admit to telemetry unit
+2. Serial cardiac enzymes
+3. EKG monitoring
+4. Cardiology consultation
+5. Aspirin 325mg stat
+6. Nitroglycerin as needed for chest pain
+7. Continue home medications
+8. Cardiac catheterization if indicated by enzyme results

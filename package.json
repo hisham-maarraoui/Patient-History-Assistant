@@ -1,0 +1,51 @@
+{
+  "name": "healthcare-provider-management",
+  "version": "1.0.0",
+  "description": "A comprehensive healthcare provider management system for doctors, specialists, and hospital staff to organize patients, manage rooms, and optimize shift schedules",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "lint": "eslint . --ext js,jsx,ts,tsx",
+    "lint:fix": "eslint . --ext js,jsx,ts,tsx --fix"
+  },
+  "dependencies": {
+    "@headlessui/react": "^1.7.0",
+    "@heroicons/react": "^2.0.0",
+    "axios": "^1.3.0",
+    "date-fns": "^2.29.0",
+    "framer-motion": "^10.0.0",
+    "pdfjs-dist": "^3.11.174",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hook-form": "^7.43.0",
+    "react-hot-toast": "^2.4.0",
+    "react-router-dom": "^6.8.0"
+  },
+  "devDependencies": {
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@vitejs/plugin-react": "^3.1.0",
+    "autoprefixer": "^10.4.0",
+    "eslint": "^8.34.0",
+    "eslint-plugin-react": "^7.32.0",
+    "eslint-plugin-react-hooks": "^4.6.0",
+    "postcss": "^8.4.0",
+    "tailwindcss": "^3.2.0",
+    "typescript": "^4.9.0",
+    "vite": "^4.1.0"
+  },
+  "keywords": [
+    "healthcare",
+    "doctor-management",
+    "patient-tracking",
+    "room-management",
+    "shift-optimization",
+    "hospital-management",
+    "react"
+  ],
+  "author": "Healthcare Provider Team",
+  "license": "MIT"
+}

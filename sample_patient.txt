@@ -1,0 +1,58 @@
+PATIENT HISTORY - JOHN DOE
+Date: December 15, 2024
+MRN: 123456789
+
+DEMOGRAPHICS:
+Name: John Doe
+Age: 65
+Gender: Male
+Room: 304A
+
+CHIEF COMPLAINT: Chest pain and shortness of breath
+
+PRIMARY DIAGNOSIS: Acute coronary syndrome with ST-elevation myocardial infarction
+
+ADMITTING DIAGNOSIS: STEMI with anterior wall involvement
+
+VITAL SIGNS:
+Blood Pressure: 160/95 mmHg
+Heart Rate: 110 bpm
+Temperature: 98.6°F
+Oxygen Saturation: 92%
+Respiratory Rate: 22/min
+
+ALLERGIES: Penicillin, Sulfa drugs
+
+CURRENT MEDICATIONS: 
+- Aspirin 325mg daily
+- Metoprolol 50mg twice daily
+- Atorvastatin 40mg daily
+- Nitroglycerin as needed
+
+LAB RESULTS:
+- Troponin I: 15.2 ng/mL (elevated)
+- CK-MB: 45 ng/mL
+- WBC: 12,500/μL
+- Hemoglobin: 13.2 g/dL
+
+PAST MEDICAL HISTORY: 
+- Hypertension (resolved with medication)
+- Type 2 Diabetes (well controlled)
+- Previous MI in 2018 (resolved)
+
+DISCONTINUED MEDICATIONS:
+- Warfarin (stopped due to bleeding risk)
+- Ibuprofen (discontinued due to GI upset)
+
+RESOLVED CONDITIONS:
+- Initial chest pain resolved with nitroglycerin
+- ST elevation resolved post-PCI
+- Patient stable and ready for discharge
+
+CURRENT STATUS: Stable, ready for discharge planning
+
+PLAN:
+- Continue current medications
+- Follow up with cardiology in 1 week
+- Cardiac rehabilitation referral
+- Discharge to home with home health services 
